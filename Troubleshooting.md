@@ -38,3 +38,14 @@
 
     - https://github.com/mitchellh/vagrant/issues/3341
     - http://stackoverflow.com/a/22723807/2912240
+
+- **Problem:** I've changed my .yaml file and now I get "No input file specified." when going to an app's path in the browser
+
+  **Solution:**
+
+  Try destroying your vagrant box and then bringing it back up again.
+
+  ```
+  $ vagrant destroy
+  $ vagrant up
+  ``` 
