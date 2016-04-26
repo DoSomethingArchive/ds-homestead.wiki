@@ -1,3 +1,10 @@
+- **Problem:** My Homestead applications can't contact each other (for example, Aurora or Voting App trying to talk to local Northstar instance).
+
+  **Solution:**
+
+    1) Add that domain to your Homestead box's `/etc/hosts` file, for example `127.0.0.1 northstar.dev`.
+
+
 - **Problem:** `vagrant up` results in an NS_ERROR_FAILURE
 
         There was an error while executing `VBoxManage`, a CLI used by Vagrant
